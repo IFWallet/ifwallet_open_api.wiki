@@ -2,10 +2,10 @@
 请微信联系 bibodeng 获取特有的 API_KEY 和 SECRET_KEY，它们是调用IFWallet钱包开放接口的凭据，请妥善保管，不得泄露。
 
 ## 请求方式
-开放接口请求方式统一，在每个请求的Header中填入：
+开放接口请求方式统一，在每个请求的Header中填入APIKEY和SECRETKEY，务必使用和以下一致的参数名：
 ```
-API_KEY: 调用方唯一标识 
-SECRET_KEY：调用方密钥 
+APIKEY: 调用方唯一标识 
+SECRETKEY：调用方密钥 
 ```
 
 ## 接口
