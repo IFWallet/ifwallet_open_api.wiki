@@ -165,5 +165,40 @@ txid 交易ID 如 df8e2c5241aa23a26c1d29077c52c87176e5a24124b8e120c4a161a67093e8
 }
 ```
 
+### 查询CashAccount
+GET https://api.ifwallet.com/open/cash/account
+
+请求参数：
+```
+page 页码 如 1
+limit 每页的条目数 如 10
+name 要搜索的CashAccount名字 如 bibodeng@136.86
+```
+
+响应结果：
+```
+{
+    "code": 0,
+    "data": {
+        "count": 1,
+        "curr_page": 1,
+        "data": [
+            {
+                "address": "bitcoincash:qrl6p8mhqxunk3e6c269yulscnlwwg9e4y37wrrjjf",
+                "block": 563756,
+                "full_name": "bibodeng#136.8689842343",
+                "identicon": 127853,
+                "name": "bibodeng",
+                "txid": "4366f616a1427bfc13b2f0d6bb324633e661662c96cc7f9370dfd9c5f6ab1946"
+            }
+        ],
+        "has_next": false,
+        "total": 1,
+        "total_page": 1
+    },
+    "message": "OK"
+}
+```
+
 
 
